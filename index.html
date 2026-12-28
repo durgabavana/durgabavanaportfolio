@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Durga Bavana</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <nav class="navbar">
+
+        <h2 class="logo">MyPortfolio.</h2>
+
+        <div class="menu-icon" onclick="toggleMenu()">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="theme-toggle">☀️</button>
+
+    </nav>
+</header>
+
+
+<!-- HOME SECTION -->
+
+<section id="home" class="home">
+
+    <div class="home-content">
+
+        <h3>Hello, I'm</h3>
+
+        <h1>DURGA BAVANA</h1>
+
+        <h2>I'm a <span>Web Developer</span></h2>
+
+        <p>
+            Welcome to my personal portfolio website.
+        </p>
+
+        <h3 class="typing-text">
+            I'm a <span id="typing"></span>
+        </h3>
+
+        <a href="#about" class="btn">
+            About Me
+        </a>
+
+        <a href="Durga_Bavana_M_Resume.pdf"
+           download="Durga_Bavana_M_Resume.pdf"
+           class="btn resume-btn">
+            Download Resume
+        </a>
+
+    </div>
+
+    <div class="home-image">
+
+        <img src="images/confident-business-woman-portrait-modern-office-environment-professional-corporate-style-confident-business-woman-portrait-436195221.webp"
+             alt="Profile Photo">
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about" class="about">
+
+    <h1 class="section-title">About Me</h1>
+
+    <div class="about-container">
+
+        <div class="about-content">
+
+            <h2>I'm a <span>Web Developer</span></h2>
+
+            <p>
+                Hello! Welcome to my portfolio.
+                I am a passionate student interested in
+                web development and programming.
+                I enjoy learning new technologies
+                and creating creative projects.
+            </p>
+
+            <p>
+                My goal is to improve my technical skills
+                and become a successful developer.
+            </p>
+
+            <a href="#contact" class="btn">
+                Contact Me
+            </a>
+
+        </div>
+
+        <div class="about-details">
+
+            <div class="detail-card">
+                <h3>Education</h3>
+                <p>B.E Computer Science Engineering</p>
+                <span>Undergraduate Student</span>
+            </div>
+
+            <div class="detail-card">
+                <h3>Interests</h3>
+                <p>Web Development</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Learning</h3>
+                <p>HTML, CSS, JavaScript</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills" class="skills">
+
+    <h1 class="section-title">My Skills</h1>
+
+    <p class="skills-subtitle">
+        Programming Languages I Know
+    </p>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h2>C</h2>
+            <p>Basic Level</p>
+            <div class="progress">
+                <div class="progress-bar" style="width:40%"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>C++</h2>
+            <p>Basic Level</p>
+            <div class="progress">
+                <div class="progress-bar" style="width:40%"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>Java</h2>
+            <p>Basic Level</p>
+            <div class="progress">
+                <div class="progress-bar" style="width:40%"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>Python</h2>
+            <p>Basic Level</p>
+            <div class="progress">
+                <div class="progress-bar" style="width:40%"></div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects" class="projects">
+
+    <h1 class="section-title">My Projects</h1>
+
+    <p class="projects-subtitle">
+        Some of my learning projects
+    </p>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+
+            <div class="project-icon">01</div>
+
+            <h2>Portfolio Website</h2>
+
+            <p>
+                A personal portfolio website created
+                using HTML and CSS to showcase my
+                skills, education and projects.
+            </p>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+
+        </div>
+
+        <div class="project-card">
+
+            <div class="project-icon">02</div>
+
+            <h2>Grocery Shop Website</h2>
+
+            <p>
+                A simple grocery shop website
+                designed to display products
+                and make shopping easier.
+            </p>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+        </div>
+
+        <div class="project-card">
+
+            <div class="project-icon">03</div>
+
+            <h2>Student Management System</h2>
+
+            <p>
+                A basic student management project
+                to manage student information
+                using programming concepts.
+            </p>
+
+            <div class="project-tags">
+                <span>C</span>
+                <span>Programming</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RESUME SECTION -->
+
+<section id="resume" class="resume">
+
+    <h1 class="section-title">My Resume</h1>
+
+    <p class="projects-subtitle">
+        Explore my education, skills and experience.
+    </p>
+
+    <div class="resume-container">
+
+        <div class="resume-card">
+
+            <div class="resume-icon">
+                📄
+            </div>
+
+            <h2>My Professional Resume</h2>
+
+            <p>
+                View my resume to know more about
+                my educational qualifications,
+                technical skills and projects.
+            </p>
+
+            <div class="resume-buttons">
+
+                <!-- VIEW RESUME -->
+
+                <a href="Durga_Bavana_M_Resume.pdf"
+                   target="_blank"
+                   rel="noopener"
+                   class="btn">
+
+                    View Resume
+
+                </a>
+
+                <!-- DOWNLOAD RESUME -->
+
+                <a href="Durga_Bavana_M_Resume.pdf"
+                   download="Durga_Bavana_M_Resume.pdf"
+                   class="btn resume-btn">
+
+                    Download Resume
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact" class="contact">
+
+    <h1 class="section-title">Contact Me</h1>
+
+    <p class="contact-subtitle">
+        Feel free to contact me for any queries
+        or collaboration.
+    </p>
+
+    <div class="contact-container">
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info">
+
+            <h2>Let's Connect!</h2>
+
+            <div class="contact-item">
+                <h3>Phone</h3>
+                <p>+91 7904293572</p>
+            </div>
+
+            <p>
+                I am always interested in learning
+                new things and connecting with people.
+            </p>
+
+            <div class="contact-item">
+                <h3>Email</h3>
+                <p>durgabavana3112@gmail.com</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>Course</h3>
+                <p>B.E Computer Science Engineering</p>
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+
+        <form class="contact-form" id="contact-form">
+
+            <input
+                type="text"
+                name="from_name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                name="from_email"
+                placeholder="Your Email"
+                required
+            >
+
+            <input
+                type="text"
+                name="subject"
+                placeholder="Subject"
+                required
+            >
+
+            <textarea
+                name="message"
+                placeholder="Your Message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button
+                type="submit"
+                class="btn"
+                id="send-btn">
+
+                Send Message
+
+            </button>
+
+            <p id="form-status"
+               role="status"
+               aria-live="polite">
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <h2>Durga Bavana</h2>
+
+    <p>
+        Computer Science Engineering Student
+    </p>
+
+    <div class="footer-line"></div>
+
+    <p>
+        © 2026 MyPortfolio. All Rights Reserved.
+    </p>
+
+    <p>
+        Designed with ❤️ by Durga Bavana
+    </p>
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<a href="#home" id="backToTop">
+    ↑
+</a>
+
+
+<!-- EMAILJS LIBRARY -->
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+
+<!-- CUSTOM JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
